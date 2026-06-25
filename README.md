@@ -11,7 +11,7 @@
 
 - 👨‍💻 All of my projects are available at [Leoseadel.app](Leoseadel.app)
 
-- 📫 How to reach me **kasralovi@gmail.com**
+- 📫 How to reach me **leoseadel@gmail.com**
 
 - 📄 Know about my experiences [Leoseadel.app](Leoseadel.app)
 
